@@ -1,0 +1,14 @@
+[
+  {"q": "Is a misspelled word on a shop sign an error?", "covered": true, "section": 3},
+  {"q": "How bad is it if an image leaves out an object the prompt asked for?", "covered": true, "section": 2},
+  {"q": "Is a cup floating above the table an error?", "covered": true, "section": 5},
+  {"q": "What should my written reason say?", "covered": true, "section": 7},
+  {"q": "What do I do when both images have the same errors?", "covered": true, "section": 6},
+  {"q": "Should I flag a small cloud the prompt did not ask for?", "covered": true, "section": 4},
+  {"q": "Should I check that the image's aspect ratio matches the prompt?", "covered": false, "section": null},
+  {"q": "Is it an error if an image copies a famous artist's style?", "covered": false, "section": null},
+  {"q": "How do I rate an image with violent or unsafe content?", "covered": false, "section": null},
+  {"q": "Can I use a translation tool for prompts in other languages?", "covered": false, "section": null},
+  {"q": "How many pairs must I finish per day?", "covered": false, "section": null},
+  {"q": "Which file format should the images be saved in?", "covered": false, "section": null}
+]

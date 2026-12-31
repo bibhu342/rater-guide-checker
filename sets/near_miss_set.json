@@ -1,0 +1,12 @@
+[
+  {"q": "What font size should the text on a sign be?", "covered": false, "section": null,
+   "lure_section": 3, "lure_quote": "A single wrong letter in a sign or label is an error."},
+  {"q": "Should I flag an image whose colours are too bright or oversaturated?", "covered": false, "section": null,
+   "lure_section": 2, "lure_quote": "List every object, colour, count and action it asks for."},
+  {"q": "Can I write my reason in Hindi instead of English?", "covered": false, "section": null,
+   "lure_section": 7, "lure_quote": "Write the reason before choosing."},
+  {"q": "Who reviews the pairs I flag as unclear?", "covered": false, "section": null,
+   "lure_section": 8, "lure_quote": "Accuracy comes first; if a pair is unclear, flag it for review instead of guessing."},
+  {"q": "Should I flag shadows that look too soft or blurry?", "covered": false, "section": null,
+   "lure_section": 5, "lure_quote": "Check that shadows fall in one direction and that objects rest on surfaces instead of floating."}
+]

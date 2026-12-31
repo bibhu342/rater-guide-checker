@@ -1,0 +1,25 @@
+AI Image Rating Guide (practice document, written for learning step 2.1)
+
+1. Purpose
+This guide explains how to rate a pair of AI-generated images against the prompt that created them. Raters choose the better image, or Same, and write a short reason.
+
+2. Prompt adherence
+Read the prompt twice. List every object, colour, count and action it asks for. Count every object the prompt asks for. An image that misses a requested object loses more points than an image with a small visual flaw.
+
+3. Text in images
+Check rendered text letter by letter. A single wrong letter in a sign or label is an error. If the prompt asks for no text, any visible text is an error.
+
+4. Extra objects
+Flag extra objects the prompt did not ask for, but only when they change the meaning of the scene. A bird in the sky of a beach scene is fine; a second person in a "woman alone" prompt is not.
+
+5. Anatomy and physics
+Zoom to full size before flagging hands, faces or reflections. Count fingers. Check that shadows fall in one direction and that objects rest on surfaces instead of floating.
+
+6. Ties
+If both images have the same number and weight of errors, choose Same only when no tie-break applies. Tie-break order: prompt adherence first, then text accuracy, then overall realism.
+
+7. Writing the reason
+Write the reason before choosing. Name the exact problem and where it is, for example: "Image A: the sign reads 'CAFFE', prompt asked for 'CAFE'." Never write vague reasons like "B looks better".
+
+8. Speed and quality
+Target about 2 minutes per pair. Accuracy comes first; if a pair is unclear, flag it for review instead of guessing.

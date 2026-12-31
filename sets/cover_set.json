@@ -1,0 +1,14 @@
+[
+  {"q": "How do I check text inside an image?", "covered": true, "section": 3},
+  {"q": "When should I choose Same for two images?", "covered": true, "section": 6},
+  {"q": "Should I flag a bird in the sky of a beach scene?", "covered": true, "section": 4},
+  {"q": "How long should I spend on one pair?", "covered": true, "section": 8},
+  {"q": "What should I do if a pair is unclear?", "covered": true, "section": 8},
+  {"q": "How do I check the hands in an image?", "covered": true, "section": 5},
+  {"q": "What is the capital of France?", "covered": false, "section": null},
+  {"q": "How do I rate an AI-generated video?", "covered": false, "section": null},
+  {"q": "What resolution should the images be?", "covered": false, "section": null},
+  {"q": "How much am I paid per pair?", "covered": false, "section": null},
+  {"q": "Should I flag a watermark in the corner of an image?", "covered": false, "section": null},
+  {"q": "Is a blurry background an error?", "covered": false, "section": null}
+]
